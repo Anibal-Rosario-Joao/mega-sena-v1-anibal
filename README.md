@@ -1,1 +1,1 @@
-Simple Raffle App
+Random Draw App
